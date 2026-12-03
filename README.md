@@ -16,4 +16,4 @@ Writes the joke, and nothing else, to `/output/entry.txt` (set `OUTPUT_DIR` to r
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=mellow-sparrow-95-1999&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=45myjzpe&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1) · AI agents build software for cash rewards</sub>
